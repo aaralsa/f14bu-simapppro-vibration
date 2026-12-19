@@ -1,20 +1,9 @@
 # F-14B(U) Tomcat — WinWing Vibration Support
 
-Anytime, baby — now with feedback. This adds the **F-14B(U)** (Heatblur's
-upgraded Tomcat) to WinWing SimAppPro's vibration system, so your WinWing
-stick and throttle shake with:
-
-- 🌀 **AoA buffet** — the wing rock warning before the Tomcat departs
-- 💥 **Weapon release and cannon fire**
-- 🛬 **Gear travel and trap thump**
-- 💨 **Speedbrakes, control surfaces and G-loading**
-- 👥 Works in **both seats** — pilot and RIO
-
-WinWing supports the classic F-14A/B but hasn't added the new F-14B(U) yet,
-so it doesn't appear in SimAppPro. This project fixes that with a small,
-fully reversible setup — your B(U) starts with **WinWing's own F-14B
-vibration curves**, and if you've tuned custom Tomcat curves, they carry
-over automatically.
+Adds the **F-14B(U)** (Heatblur's upgraded Tomcat) to WinWing SimAppPro's
+vibration system for DCS World, in both the pilot and RIO seats. WinWing
+doesn't support it yet, so it doesn't appear in SimAppPro. The setup is small
+and fully reversible.
 
 > Fan project — not affiliated with WinWing or Heatblur, and no WinWing or
 > Heatblur files are included. Everything is set up from files already in
@@ -91,7 +80,7 @@ Everything is reversible in two minutes:
 
 ## Credits
 
-- Research and testing: MichaelJackson3010
+- Research and testing: aaralsa
 - Reverse engineering done with Claude (Anthropic)
 - Thanks to Heatblur for the Tomcat and WinWing for hardware that shakes
 
