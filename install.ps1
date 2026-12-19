@@ -1,5 +1,5 @@
 # F-14B(U) Tomcat vibration support installer for WinWing SimAppPro
-# https://github.com/MichaelJackson3010/f14bu-simapppro-vibration
+# https://github.com/aaralsa/f14bu-simapppro-vibration
 #
 # What it does (see README.md for details):
 #   1. Adds the F-14B(U) to SimAppPro's aircraft list (one file in Program

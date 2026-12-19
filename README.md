@@ -76,7 +76,7 @@ Everything is reversible in two minutes:
 - If WinWing ships official F-14B(U) support one day, the installer notices
   and steps aside automatically.
 - Flying the F-100D Super Sabre too? Same treatment here:
-  [f100d-simapppro-vibration](https://github.com/MichaelJackson3010/f100d-simapppro-vibration).
+  [f100d-simapppro-vibration](https://github.com/aaralsa/f100d-simapppro-vibration).
 
 ## Credits
 
@@ -85,7 +85,7 @@ Everything is reversible in two minutes:
 - Thanks to Heatblur for the Tomcat and WinWing for hardware that shakes
 
 *Curious how it all works under the hood? See
-[TECHNICAL.md](https://github.com/MichaelJackson3010/f100d-simapppro-vibration/blob/main/TECHNICAL.md)
+[TECHNICAL.md](https://github.com/aaralsa/f100d-simapppro-vibration/blob/main/TECHNICAL.md)
 in the F-100D repo for the full write-up of SimAppPro's vibration internals —
 everything there applies here too, except the B(U) needs no detection stub
 (its module folder already sits where SimAppPro scans).*
